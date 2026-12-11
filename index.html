@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <meta name="description" content="ELITE GENTS — premium men's casual footwear in Kenya. Step up your style.">
+  <title>ELITE GENTS | Step Up Your Style</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">PREMIUM MEN'S CASUAL FOOTWEAR <span>•</span> MADE FOR YOUR EVERYDAY STYLE</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Elite Gents home">
+      <img src="assets/elite-gents-mark.png" alt="ELITE GENTS KE logo">
+      <span class="brand-copy"><strong>ELITE GENTS KE</strong><small>CASUAL FOOTWEAR</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#collection">Collection</a><a href="#about">Our Story</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Open shopping bag">BAG <span id="cartCount">0</span></button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE GENTLEMAN'S EDITION</p>
+        <h1>Step into<br><em>your standard.</em></h1>
+        <p class="hero-text">Everyday comfort. Distinctive style. Discover casual footwear selected for men who value the details.</p>
+        <a class="gold-button" href="#collection">EXPLORE THE COLLECTION <span>↗</span></a>
+        <div class="hero-note"><span class="gold-line"></span> CURATED STYLE · KENYA</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-ring"></div>
+        <img class="hero-logo" src="assets/elite-gents-logo.png" alt="ELITE GENTS KE logo">
+        
+      </div>
+      <div class="hero-bottom">ELITE GENTS <span>—</span> STEP UP YOUR STYLE</div>
+    </section>
+
+    <section class="benefits" aria-label="Shopping benefits">
+      <div><span class="benefit-icon">✧</span><p><b>Curated Styles</b><small>Selected for everyday wear</small></p></div>
+      <div><span class="benefit-icon">◈</span><p><b>Easy Ordering</b><small>Order online or on WhatsApp</small></p></div>
+      <div><span class="benefit-icon">⌖</span><p><b>Kenya Based</b><small>Serving customers across Kenya</small></p></div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">SHOP BY BRAND</p><h2>The collection<span>.</span></h2></div>
+        <p class="section-intro">Tap a brand to see all of its shoes in one window. Select a pair and contact our team to confirm the price, size and delivery.</p>
+      </div>
+      <div class="shop-tools">
+        <button class="text-link view-all" id="viewAll" type="button">VIEW ALL 47 STYLES <span>→</span></button>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search brand or style..." aria-label="Search shoes"></label>
+      </div>
+      <div class="search-results" id="searchResults" hidden>
+        <h3 id="searchTitle"></h3>
+        <div class="product-grid" id="searchGrid"></div>
+      </div>
+      <div class="brand-grid" id="brandGrid"></div>
+      <p class="photo-note">Prices are not displayed yet; contact our team to confirm pricing, sizes and availability.</p>
+    </section>
+
+    <section class="brand-story" id="about">
+      <div class="story-mark"><img src="assets/elite-gents-mark.png" alt="ELITE GENTS KE"></div>
+      <div class="story-copy"><p class="eyebrow">THE ELITE GENTS STANDARD</p><h2>Good style is<br><em>in the details.</em></h2><p>ELITE GENTS brings together comfortable casual footwear and a clean, confident look. Find a pair for your daily routine, weekends and everything in between.</p><a href="#collection" class="text-link">DISCOVER THE COLLECTION <span>→</span></a></div>
+    </section>
+
+    <section class="contact-strip" id="contact">
+      <div><p class="eyebrow">NEED A HAND?</p><h2>Let's find your pair.</h2><p>Ask about shoe sizes, pricing, availability and delivery anywhere in Kenya.</p></div>
+      <a class="gold-button" href="https://wa.me/254115618772?text=Hello%20ELITE%20GENTS%2C%20I%27d%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">CHAT ON WHATSAPP ↗</a>
+    </section>
+  </main>
+
+  <div class="brand-view" id="brandView" aria-hidden="true" role="dialog" aria-label="Brand shoes">
+    <div class="bv-head">
+      <button class="bv-back" id="brandBack" type="button">← BACK</button>
+      <div class="bv-title"><h2 id="brandViewTitle"></h2><p id="brandViewCount"></p></div>
+      <button class="cart-button" id="brandBag" type="button">BAG</button>
+    </div>
+    <div class="bv-body"><div class="product-grid" id="brandProducts"></div></div>
+  </div>
+  <div class="lightbox" id="lightbox"><img id="lightboxImg" alt=""><p id="lightboxCap"></p><span class="lb-close">×</span></div>
+
+  <footer><a href="#home" class="footer-brand">ELITE GENTS KE<span>®</span></a><p>CASUAL FOOTWEAR · KENYA</p><small>© <span id="year"></span> ELITE GENTS. All rights reserved.</small></footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3>Shopping bag</h3></div><button id="closeCart" aria-label="Close bag">×</button></div>
+    <div id="cartItems" class="cart-items"><p class="empty-cart">Your bag is waiting for a great pair.</p></div>
+    <div class="drawer-foot"><p>Prices and availability are confirmed directly with our team.</p><button class="gold-button full" id="checkoutButton">ORDER VIA WHATSAPP ↗</button></div>
+  </aside>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
